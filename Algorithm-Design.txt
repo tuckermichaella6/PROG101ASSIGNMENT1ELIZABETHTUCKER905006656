@@ -1,0 +1,35 @@
+EDUCATION MANAGEMENT SYSTEM
+ALGORITHM DESIGN
+
+1. Start the program.
+2. Declare the variables needed for the menu choice, student name, student ID, attendance status, three scores, total, and average.
+3. Set the menu choice to 0.
+4. Repeat the menu while the choice is not 6:
+   a. Display the Education Management System menu.
+   b. Read the user's menu choice.
+   c. If the choice is 1:
+      - Ask for the student's name.
+      - Read the student's name.
+      - Ask for the student's ID.
+      - Read the student's ID.
+      - Display a registration confirmation.
+   d. If the choice is 2:
+      - Ask for the student's ID.
+      - Read the student's ID.
+      - Ask for the attendance status.
+      - Read the attendance status.
+      - Display an attendance confirmation.
+   e. If the choice is 3:
+      - Ask for score 1 and read it.
+      - Ask for score 2 and read it.
+      - Ask for score 3 and read it.
+      - Add the three scores to calculate the total.
+      - Divide the total by 3 to calculate the average.
+      - Display the average.
+   f. If the choice is 4, display the report-generation confirmation.
+   g. If the choice is 5, display the thank-you message.
+   h. If the choice is greater than 5, display an invalid-option message.
+   i. If the choice is less than 1, display an invalid-choice message.
+5. End the program when the choice becomes 6.
+
+NOTE: This algorithm describes the submitted pseudocode. The menu's exit option and the placement of choices 4 and 5 should be checked in the Flowgorithm design before final submission.

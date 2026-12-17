@@ -1,0 +1,59 @@
+Function Main
+    Declare Integer choice
+    Declare String studentname
+    Declare String studentid
+    Declare String attendacestatus
+    Declare Real score1
+    Declare Real score2
+    Declare Real score3
+    Declare Real total
+    Declare Real average
+    Assign choice = 0
+    While choice<>6
+        Output "EDUCATION MANAGEMNT SYSTEM"
+        Output "REGISTER STUDENT"
+        Output "record Attendace"
+        Output "Calculate Results"
+        Output "Generate report"
+        Output "exits"
+        Input choice
+        If choice=1
+            Output "enter student name"
+            Input studentname
+            Output "enter student id"
+            Input studentid
+            Output "registerd successfully"
+        End
+        If choice=2
+            Output "enter student id"
+            Input studentid
+            Output "enter attendace status"
+            Input attendacestatus
+            Output "record successfully"
+        End
+        If choice=3
+            Output "enter score 1"
+            Input score1
+            Output "enter score 2"
+            Input score2
+            Output "enter score 3"
+            Input score3
+            Assign total = score1+score2+score3
+            Assign average = total/3
+            Output "average"
+            If choice=4
+                Output "successfully generate"
+            End
+            If choice=5
+                Output "THank you for using the CEMS"
+            End
+            If choice > 5
+                Output "invalid option"
+            Else
+                If choice < 1
+                    Output "false"
+                End
+            End
+        End
+    End
+End

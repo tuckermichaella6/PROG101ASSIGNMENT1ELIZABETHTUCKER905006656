@@ -2,9 +2,9 @@
 ## PROG101 – Principles of Programming Logic and Design
 ### Individual Assignment: Designing Logical Solutions for Sierra Leone Community Challenges
 
-**Prepared by:** Melinda Khadija Sesay  
-**Student ID:** To be added  
-**Examiner:** Elijah Fullah  
+**Prepared by:** Elizabeth Tucker  
+**Student ID:** 905006656  
+**Examiner:** Mr  RIchard aruna  
 **Semester:** 01 (September 2026 – January 2027)  
 **Submission deadline:** Week 4
 
